@@ -34,7 +34,8 @@ The testbench can be used to check:
 - Prevention of overflow and underflow
 
 ## Simulation Waveform
-![FIFO simulation waveform](Screenshot%2026-12-26%215024.png)
+
+![Synchronous FIFO simulation](Screenshot%202026-12-26%20215024.png))
 
 ## Learning Outcomes
 - Verilog HDL
